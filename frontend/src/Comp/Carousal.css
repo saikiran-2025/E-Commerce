@@ -1,0 +1,167 @@
+/*==========================
+        CAROUSAL
+===========================*/
+
+.bnr{
+    width:100%;
+    height:650px;
+    margin:25px auto;
+    position:relative;
+    overflow:hidden;
+    border-radius:24px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.bnr img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+    transition:.5s;
+}
+
+/*==========================
+      LEFT & RIGHT ARROWS
+===========================*/
+
+.bnr .fa-chevron-left,
+.bnr .fa-chevron-right{
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    background:#fff;
+    color:#111;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+.bnr .fa-chevron-left{
+    left:25px;
+}
+
+.bnr .fa-chevron-right{
+    right:25px;
+}
+
+.bnr .fa-chevron-left:hover,
+.bnr .fa-chevron-right:hover{
+    background:#111;
+    color:#fff;
+}
+
+/*==========================
+        CIRCLES
+===========================*/
+
+.circles{
+    position:absolute;
+    bottom:22px;
+    left:50%;
+    transform:translateX(-50%);
+    display:flex;
+    gap:12px;
+}
+
+.circles i{
+    font-size:13px;
+    color:#fff;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.circles i:hover{
+    transform:scale(1.2);
+}
+
+/*==========================
+      RESPONSIVE
+===========================*/
+
+@media(max-width:1200px){
+
+    .bnr{
+        height:420px;
+    }
+
+}
+
+@media(max-width:992px){
+
+    .bnr{
+        height:350px;
+    }
+
+    .bnr .fa-less-than,
+    .bnr .fa-greater-than{
+        width:48px;
+        height:48px;
+        font-size:16px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .bnr{
+        height:260px;
+        border-radius:18px;
+    }
+
+    .bnr .fa-less-than,
+    .bnr .fa-greater-than{
+        width:42px;
+        height:42px;
+        font-size:14px;
+    }
+
+    .bnr .fa-less-than{
+        left:12px;
+    }
+
+    .bnr .fa-greater-than{
+        right:12px;
+    }
+
+    .circles{
+        bottom:14px;
+        gap:10px;
+    }
+
+    .circles i{
+        font-size:10px;
+    }
+
+}
+
+@media(max-width:480px){
+
+    .bnr{
+        height:190px;
+        border-radius:14px;
+    }
+
+    .bnr .fa-less-than,
+    .bnr .fa-greater-than{
+        width:36px;
+        height:36px;
+        font-size:12px;
+    }
+
+    .circles{
+        bottom:10px;
+        gap:8px;
+    }
+
+    .circles i{
+        font-size:8px;
+    }
+
+}
