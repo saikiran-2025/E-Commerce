@@ -52,7 +52,7 @@ const Add_product = () => {
       formData.append("price", price);
       formData.append("featuredImage", featuredImage);
 
-      await axios.post("http://localhost:5000/addproducts", formData, {
+      await axios.post("https://e-commerce-backend-eikx.onrender.com/addproducts", formData, {
         headers: {
           Authorization: `Bearer ${token}`,
           "Content-Type": "multipart/form-data",
