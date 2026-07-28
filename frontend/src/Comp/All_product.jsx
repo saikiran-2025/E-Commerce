@@ -18,7 +18,7 @@ const All_product = () => {
     try {
       setMsg("");
 
-      const res = await axios.get("http://localhost:5000/products");
+      const res = await axios.get("https://e-commerce-backend-eikx.onrender.com/products");
 
       setProducts(res.data.products || []);
     } catch (error) {
@@ -35,7 +35,7 @@ const All_product = () => {
       setMsg("");
 
       await axios.post(
-        "http://localhost:5000/cart/add",
+        "https://e-commerce-backend-eikx.onrender.com/cart/add",
         { productId: id },
         {
           headers: {
