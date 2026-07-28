@@ -14,7 +14,7 @@ const My_cart = () => {
     try {
       setMsg("");
 
-      const res = await axios.get("http://localhost:5000/cart", {
+      const res = await axios.get("https://e-commerce-backend-eikx.onrender.com/cart", {
         headers: {
           Authorization: `Bearer ${token}`,
         },
@@ -37,7 +37,7 @@ const My_cart = () => {
       setMsg("");
 
       await axios.patch(
-        "http://localhost:5000/cart/item",
+        "https://e-commerce-backend-eikx.onrender.com/cart/item",
         { productId, action },
         {
           headers: {
@@ -56,7 +56,7 @@ const My_cart = () => {
     try {
       setMsg("");
 
-      await axios.delete("http://localhost:5000/cart/item", {
+      await axios.delete("https://e-commerce-backend-eikx.onrender.com/cart/item", {
         headers: {
           Authorization: `Bearer ${token}`,
         },
