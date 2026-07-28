@@ -32,7 +32,7 @@ const Login = () => {
       setMsg("");
 
       const res = await axios.post(
-        "http://localhost:5000/login",
+        "https://e-commerce-backend-eikx.onrender.com/login",
         data
       );
 
