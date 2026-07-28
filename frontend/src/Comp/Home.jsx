@@ -13,7 +13,7 @@ const Home = () => {
 
   const fetchRecentProducts = async () => {
     try {
-      const res = await axios.get("http://localhost:5000/products");
+      const res = await axios.get("https://e-commerce-backend-eikx.onrender.com/products");
       const allProducts = res.data.products || [];
       setProducts(allProducts.slice(0, 5));
     } catch (err) {
