@@ -34,7 +34,7 @@ const Reset_pwd = () => {
       setLoading(true);
 
       const res = await axios.post(
-        "http://localhost:5000/reset",
+        "https://e-commerce-backend-eikx.onrender.com/reset",
         data
       );
 
