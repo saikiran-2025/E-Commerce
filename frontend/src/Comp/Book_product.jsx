@@ -17,7 +17,7 @@ const Book_product = () => {
         setMsg("");
 
         const res = await axios.get(
-          `http://localhost:5000/products/${id}`,
+          `https://e-commerce-backend-eikx.onrender.com/products/${id}`,
           {
             headers: {
               Authorization: `Bearer ${token}`,
@@ -42,7 +42,7 @@ const Book_product = () => {
   const handleAddToCart = async () => {
     try {
       await axios.post(
-        "http://localhost:5000/cart/add",
+        "https://e-commerce-backend-eikx.onrender.com/cart/add",
         { productId: product._id },
         {
           headers: {
