@@ -53,7 +53,7 @@ const Payment = () => {
       }
 
       const res = await axios.post(
-        "http://localhost:5000/payment",
+        "https://e-commerce-backend-eikx.onrender.com/payment",
         {
           productId: orderItem._id || orderItem.productId,
           ...formData,
