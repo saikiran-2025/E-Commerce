@@ -18,7 +18,7 @@ const Logout = () => {
 
             if (user?.username) {
                 await axios.post(
-                    `http://localhost:5000/logout/${user.email}`
+                    `https://e-commerce-backend-eikx.onrender.com/logout/${user.email}`
                 );
             }
 
